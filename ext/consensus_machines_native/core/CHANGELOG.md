@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.1](https://github.com/seuros/consensus_machines/compare/consensus-machines-v0.6.0...consensus-machines-v0.6.1) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** require magnus 0.10 and matryona-machines 0.8 ([7a4b5cf](https://github.com/seuros/consensus_machines/commit/7a4b5cf054a0b0a52cd737804d95549a10845f65))
+
 ## [0.6.0](https://github.com/seuros/consensus_machines/compare/consensus-machines-v0.5.0...consensus-machines-v0.6.0) (2026-11-16)
 
 

@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.5.2](https://github.com/seuros/consensus_machines/compare/consensus_machines/v0.5.1...consensus_machines/v0.5.2) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** raise the quorum-machines floor to 0.4.2 ([793898d](https://github.com/seuros/consensus_machines/commit/793898d95952fd351d3a637174f6f06597259b76))
+* **deps:** require magnus 0.10 and matryona-machines 0.8 ([7a4b5cf](https://github.com/seuros/consensus_machines/commit/7a4b5cf054a0b0a52cd737804d95549a10845f65))
+
 ## [0.5.1](https://github.com/seuros/consensus_machines/compare/consensus_machines/v0.5.0...consensus_machines/v0.5.1) (2026-11-16)
 
 
