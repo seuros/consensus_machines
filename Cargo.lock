@@ -194,9 +194,9 @@ dependencies = [
 
 [[package]]
 name = "quorum-machines"
-version = "0.4.1"
+version = "0.4.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "7d0ed704f4264091cf15a0e4a3cdc8e717887b9bba1c81eb8141ab72ded90e8a"
+checksum = "022f68d753e08048716244c0c1ac44d55291866ca79f2fa75bece3bd26786769"
 
 [[package]]
 name = "quote"
